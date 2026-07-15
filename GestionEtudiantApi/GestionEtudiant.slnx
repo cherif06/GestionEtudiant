@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../GestionEtudiantWinform/WinForms.csproj" Id="b4598537-6ba4-4045-a8d1-f4237a4724a5" />
+  <Project Path="APIREST.csproj" />
+</Solution>

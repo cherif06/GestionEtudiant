@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Application GestionEtudiant",
+    "Projects": [
+      {
+        "Path": "..\\GestionEtudiantWinform\\WinForms.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "APIREST.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
